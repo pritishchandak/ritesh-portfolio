@@ -275,6 +275,25 @@ h1 em { color: #78bacb; font-style: normal; }
 .licence-card ul { list-style: none; margin: 0; padding: 18px 0 0; border-top: 1px solid var(--line); }
 .licence-card li { color: var(--slate); font-size: 14px; line-height: 1.55; margin: 0 0 9px; padding-left: 14px; position: relative; }
 .licence-card li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--blue); position: absolute; left: 0; top: .72em; }
+.brand-logo-strip { width: min(1180px, calc(100% - 48px)); margin: 70px auto 16px; min-height: 110px; border: 1px solid var(--line); display: grid; grid-template-columns: repeat(7, 1fr); align-items: center; background: var(--white); }
+.brand-logo { min-height: 110px; display: flex; align-items: center; justify-content: center; gap: 8px; border-right: 1px solid var(--line); color: var(--ink); }
+.brand-logo:last-child { border-right: 0; }
+.brand-logo strong, .brand-logo > span:last-child { font-family: var(--font-display); }
+.linkedin-logo svg { width: 48px; height: 48px; }
+.linkedin-logo rect { fill: #0a66c2; }
+.microsoft-logo { font-size: 12px; font-weight: 700; }
+.microsoft-mark { width: 28px; height: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+.microsoft-mark i:nth-child(1) { background: #f35325; }
+.microsoft-mark i:nth-child(2) { background: #81bc06; }
+.microsoft-mark i:nth-child(3) { background: #05a6f0; }
+.microsoft-mark i:nth-child(4) { background: #ffba08; }
+.pmi-logo strong { color: #183a68; font-size: 24px; letter-spacing: 2px; border-left: 5px solid #e31b23; padding-left: 8px; }
+.shrm-logo strong { color: #6a0d4a; font-size: 16px; letter-spacing: 1px; }
+.aws-logo { position: relative; flex-direction: column; }
+.aws-logo strong { color: #232f3e; font-family: var(--font-display); font-size: 20px; font-style: italic; }
+.aws-smile { width: 30px; height: 8px; border-bottom: 3px solid #ff9900; border-radius: 0 0 50% 50%; }
+.google-logo strong { font-size: 18px; background: linear-gradient(90deg,#4285f4 0 26%,#ea4335 26% 48%,#fbbc05 48% 68%,#34a853 68%); color: transparent; background-clip: text; -webkit-background-clip: text; }
+.icagile-logo strong { color: #176e6b; font-size: 16px; }
 .credential-content { border-top: 1px solid var(--line); }
 .credential-row { min-height: 105px; display: grid; grid-template-columns: 60px 1fr; align-items: center; border-bottom: 1px solid var(--line); }
 .credential-row > span { color: var(--gold); font-size: 11px; font-weight: 700; }
@@ -304,6 +323,9 @@ h1 em { color: #78bacb; font-style: normal; }
 .contact-option:hover { transform: translateY(-3px); background: #fffdf7; }
 .contact-option-label { color: var(--slate); font-size: 11px; text-transform: uppercase; letter-spacing: 1.4px; margin-bottom: 8px; }
 .contact-option strong { font-family: var(--font-display); font-size: 17px; }
+.linkedin-contact { padding-left: 64px; }
+.linkedin-mini { position: absolute; left: 26px; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; }
+.linkedin-mini rect { fill: #0a66c2; }
 .contact-arrow {
   position: absolute;
   right: 24px;
@@ -332,6 +354,9 @@ footer { background: #061426; color: #aab7c5; }
   .impact-inner, .credentials-grid, .technology-row, .connect-inner, .footer-inner { width: min(100% - 36px, 900px); }
   .licence-grid { width: min(100% - 36px, 900px); }
   .projects-heading, .project-grid { width: min(100% - 36px, 900px); }
+  .brand-logo-strip { width: min(100% - 36px, 900px); grid-template-columns: repeat(4, 1fr); }
+  .brand-logo:nth-child(4) { border-right: 0; }
+  .brand-logo:nth-child(n+5) { border-top: 1px solid var(--line); }
   .hero-grid { grid-template-columns: 56% 44%; }
   h1 { font-size: 58px; }
   .portrait-frame img { width: 380px; }
@@ -385,6 +410,10 @@ footer { background: #061426; color: #aab7c5; }
   .project-grid { grid-template-columns: 1fr; width: calc(100% - 36px); }
   .project-card.featured-project { grid-column: auto; }
   .project-meta { flex-direction: column; gap: 6px; }
+  .brand-logo-strip { grid-template-columns: repeat(2, 1fr); width: calc(100% - 36px); }
+  .brand-logo { border-right: 1px solid var(--line); }
+  .brand-logo:nth-child(even) { border-right: 0; }
+  .brand-logo:nth-child(n+3) { border-top: 1px solid var(--line); }
   .technology-row { grid-template-columns: repeat(2, 1fr); }
   .technology-row span { border-right: 1px solid var(--line); }
   .technology-row span:nth-child(even) { border-right: 0; }
