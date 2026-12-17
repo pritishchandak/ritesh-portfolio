@@ -410,10 +410,33 @@ footer { background: #061426; color: #aab7c5; }
   .project-grid { grid-template-columns: 1fr; width: calc(100% - 36px); }
   .project-card.featured-project { grid-column: auto; }
   .project-meta { flex-direction: column; gap: 6px; }
-  .brand-logo-strip { grid-template-columns: repeat(2, 1fr); width: calc(100% - 36px); }
-  .brand-logo { border-right: 1px solid var(--line); }
-  .brand-logo:nth-child(even) { border-right: 0; }
-  .brand-logo:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .brand-logo-strip {
+    width: calc(100% - 36px);
+    min-height: 0;
+    margin-top: 42px;
+    padding: 8px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .brand-logo,
+  .brand-logo:nth-child(n) {
+    min-width: 0;
+    min-height: 64px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+  }
+  .brand-logo:nth-child(7) { grid-column: 2; }
+  .linkedin-logo svg { width: 34px; height: 34px; }
+  .microsoft-logo { gap: 0; }
+  .microsoft-logo > span:last-child { display: none; }
+  .microsoft-mark { width: 22px; height: 22px; }
+  .pmi-logo strong { font-size: 19px; }
+  .shrm-logo strong, .icagile-logo strong { font-size: 13px; }
+  .aws-logo strong { font-size: 16px; }
+  .aws-smile { width: 24px; }
+  .google-logo strong { font-size: 15px; }
   .technology-row { grid-template-columns: repeat(2, 1fr); }
   .technology-row span { border-right: 1px solid var(--line); }
   .technology-row span:nth-child(even) { border-right: 0; }
