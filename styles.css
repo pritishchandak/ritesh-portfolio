@@ -250,6 +250,15 @@ h1 em { color: #78bacb; font-style: normal; }
 
 .credentials { background: var(--white); }
 .credentials-grid { display: grid; grid-template-columns: 38% 62%; }
+.credentials-intro { display: flex; align-items: flex-end; padding-bottom: 8px; }
+.credentials-intro p { color: var(--slate); font-size: 17px; line-height: 1.7; max-width: 620px; margin: 0; }
+.licence-grid { width: min(1180px, calc(100% - 48px)); margin: 64px auto 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.licence-card { background: var(--cream); border: 1px solid #e4e5df; padding: 34px 34px 32px; position: relative; }
+.licence-number { position: absolute; right: 28px; top: 34px; color: var(--gold); font-size: 11px; font-weight: 700; }
+.licence-card h3 { font-size: 21px; line-height: 1.35; max-width: 420px; margin: 0 0 22px; padding-right: 35px; }
+.licence-card ul { list-style: none; margin: 0; padding: 18px 0 0; border-top: 1px solid var(--line); }
+.licence-card li { color: var(--slate); font-size: 14px; line-height: 1.55; margin: 0 0 9px; padding-left: 14px; position: relative; }
+.licence-card li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--blue); position: absolute; left: 0; top: .72em; }
 .credential-content { border-top: 1px solid var(--line); }
 .credential-row { min-height: 105px; display: grid; grid-template-columns: 60px 1fr; align-items: center; border-bottom: 1px solid var(--line); }
 .credential-row > span { color: var(--gold); font-size: 11px; font-weight: 700; }
@@ -305,6 +314,7 @@ footer { background: #061426; color: #aab7c5; }
 @media (max-width: 980px) {
   .nav-wrap, .hero-grid, .trust-inner, .section-grid, .section-heading.centered, .service-grid,
   .impact-inner, .credentials-grid, .technology-row, .connect-inner, .footer-inner { width: min(100% - 36px, 900px); }
+  .licence-grid { width: min(100% - 36px, 900px); }
   .hero-grid { grid-template-columns: 56% 44%; }
   h1 { font-size: 58px; }
   .portrait-frame img { width: 380px; }
@@ -345,6 +355,7 @@ footer { background: #061426; color: #aab7c5; }
   .capability-list { flex-wrap: wrap; justify-content: flex-start; gap: 12px 20px; font-size: 12px; }
   .section { padding: 80px 0; }
   .section-grid, .credentials-grid, .impact-inner, .connect-inner { grid-template-columns: 1fr; gap: 42px; }
+  .licence-grid { grid-template-columns: 1fr; width: calc(100% - 36px); margin-top: 42px; }
   .section-heading h2, .credentials h2 { font-size: 42px; }
   .about-copy .large-copy { font-size: 20px; }
   .service-grid { grid-template-columns: 1fr; }
