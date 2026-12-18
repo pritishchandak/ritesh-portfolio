@@ -25,14 +25,20 @@ body {
 img { max-width: 100%; display: block; }
 a { color: inherit; text-decoration: none; }
 
+main section[id] { scroll-margin-top: 82px; }
+
 .site-header {
   height: 82px;
   display: flex;
   align-items: center;
-  position: absolute;
+  position: fixed;
+  top: 0;
+  left: 0;
   z-index: 20;
   width: 100%;
   color: var(--white);
+  background: var(--ink);
+  box-shadow: 0 2px 12px rgba(0,0,0,.12);
 }
 .nav-wrap, .hero-grid, .trust-inner, .section-grid, .section-heading.centered,
 .service-grid, .impact-inner, .credentials-grid, .technology-row, .connect-inner,
@@ -464,6 +470,7 @@ footer { background: #061426; color: #aab7c5; }
 }
 
 @media (max-width: 760px) {
+  main section[id] { scroll-margin-top: 68px; }
   .site-header { height: 68px; }
   .menu-toggle { display: flex; width: 42px; height: 42px; border: 0; background: transparent; flex-direction: column; justify-content: center; align-items: center; gap: 7px; z-index: 30; }
   .menu-toggle span { width: 22px; height: 2px; background: var(--white); transition: .2s; }
