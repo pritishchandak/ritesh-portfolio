@@ -1,0 +1,7 @@
+# Local source documents
+*.docx
+/retesh_details.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
