@@ -444,6 +444,15 @@ footer { background: #061426; color: #aab7c5; }
 .footer-inner p { margin: 0; font-size: 12px; text-align: center; }
 .footer-brand { color: var(--white); }
 .back-to-top { width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.18); border-radius: 50%; display: grid; place-items: center; }
+.footer-copyright {
+  margin: 0;
+  padding: 14px 24px;
+  border-top: 1px solid rgba(255,255,255,.1);
+  color: #aab7c5;
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
 
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .75s ease, transform .75s ease; }
 .reveal.visible { opacity: 1; transform: translateY(0); }
